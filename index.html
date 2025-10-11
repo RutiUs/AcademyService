@@ -735,21 +735,21 @@
             <div class="solution__box-form">
                 <form class="solution__form" method="post" id="form" action="./send.php">
                     <div class="input-box">
-                        <input class="solution__form-input" id="name" name="name" type="text" placeholder="Имя ">
+                        <input class="solution__form-input" id="name" name="name" required type="text" placeholder="Имя ">
                     </div>
                     <div class="input-box">
-                        <input class="solution__form-input" id="phone" name="phone" type="number" placeholder="Телефон">
+                        <input class="solution__form-input" id="phone" name="phone" required type="number" placeholder="Телефон">
                     </div>
                     <div class="input-box">
-                        <input class="solution__form-input" id="email" name="email" type="email" placeholder="Email">
+                        <input class="solution__form-input" id="email" name="email" required type="email" placeholder="Email">
                     </div>
-                    <textarea class="solution__form-textarea" name="comment" placeholder="Комментарий"></textarea>
+                    <textarea class="solution__form-textarea" name="comment" required placeholder="Комментарий"></textarea>
                     <button class="solution__form-btn" type="submit" value="Отпарвить">
                         Отправить
                     </button>
                     <input type="hidden" name="act" value="order">
                     <label class="solution__form-label">
-                        <input class="solution__form-checkbox" id="checkbox" name="checkbox" type="checkbox">
+                        <input class="solution__form-checkbox" id="checkbox" required name="checkbox" type="checkbox">
                         <span class="solution__form-span">
                             Даю согласие на обработку персональных данных
                         </span>
